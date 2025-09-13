@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>border and shadow example </title>
+    <style>
+        body{
+            font-family: 'Times New Roman', Times, serif;
+            background-color: aqua;
+            padding: 20px ;
+        }
+        .box{
+            width: 250px ;
+            height: min-content;
+            margin: 20px;
+            padding: 15px;
+            display: inline-block;
+            text-align: center;
+            background-color: whites;
+        }
+        .box1{
+            border: 2px solid red
+    border: radius 10%;
+    ::shadow::content
+
+        }
+        .box2{
+            border: 3px dotted green;
+            border-radius: 50%;
+            box-shadow: 5px 12px rgba(red, green, blue, alpha);
+        }
+        .box3{
+            border: 4px dashed blue;
+            border-radius: 25px;
+            box-shadow: 0 0 15px rgb(red, green, blue);
+        }
+        .box4{
+            border: 20px solid;
+            border-radius: 12px 32px 23px 34px green red blue ;
+            box-shadow: none;
+        }
+    </style>
+</head>
+<body>
+   <h2>css ,border,radius and shadow </h2> 
+   <div class="box box1"> solid border +shadow </div>
+   <div class="box box2"> dashed border+inset shadow </div>
+   <div class="box box3"> dotted border +glow shadow</div>
+   <div class="box box4 ">doubleborder+circular shape  </div>
+</body>
+</html>
